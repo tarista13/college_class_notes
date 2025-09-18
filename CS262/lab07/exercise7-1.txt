@@ -1,0 +1,7 @@
+playerTable(ID, emailAddress, name, cash)
+playerGameTable(gameID, playerID, score)
+gameTable(ID, time)
+propertyTable(propertyID, propertyName, ownerID)
+houseTable(houseID, propertyID, owerID)
+hotelTable(hotelID, propertyID, ownerID)
+pieceLocationTable(pieceID, playerID, location)

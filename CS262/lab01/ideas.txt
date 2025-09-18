@@ -1,0 +1,16 @@
+Exercise 1.1:
+
+An application that you think is both interesting and tractable:
+
+One issue I encounter at my house is that it can sometimes get pretty messy, and my roommates aren't usually too happy about taking care of the mess. Occasionally, someone takes the initiative to clean up, which means they don't have to do it for a few days until everyone else in the house contributes to cleaning. However, some days, someone might send a text in our group chat, saying we need to clean up, and the person who cleaned up the previous day claims they don't need to because they already did their part. This often leads to arguments because there's no organized way to determine who should clean what. It's also awkward to keep reminding or assigning chores to specific people. Therefore, I believe an app that helps us assign chores would be beneficial.
+
+In this application, each person can have a personal account, but you can group yourselves by houses. You can create a list of chores that need to be done (anyone can add them), and the app can assign the chores accordingly. Once a chore is completed, you can mark it as done, and it will be recorded in your profile along with the task, date, and score. Additionally, there could be a scoring system where more challenging or time-consuming chores are worth more points, while easier ones are worth fewer points. This way, you can assign chores to individuals with fewer points, making it a fair and less confrontational approach to getting chores done. This can apply to the dorms as well if there are chores for their floor or even for suite mates.
+
+
+A wacky application that would be really sweet - who cares if it can be built or not:
+
+I'm really into sports betting, but I find it quite challenging because you can never predict the outcomes of games or how players will perform. Typically, I make my choices based on gut feelings and the statistics I look at. However, checking statistics often involves visiting multiple websites, which can be quite tedious. While this idea can apply to all sports, I'm most familiar with baseball, so I'll focus on that.
+
+In sports betting, there are various categories to consider, such as moneylines (predicting the winner), pitcher strikeouts, player's total bases, hits + runs + RBIs, and more. My idea is to create an app that consolidates past statistics and information into one convenient platform. This app would include data like how a player performed against a specific team, how a particular hitter fared against a certain pitcher, and how a player's performance is affected by different weather conditions or stadiums.
+
+Currently, this information is scattered across different websites, making it challenging to access. From my perspective, having easy access to this consolidated information would boost my confidence in making betting decisions. Over time, we could also track the accuracy of our own predictions, and once we gather a big enough dataset, we could develop our own odds to share with the public.
